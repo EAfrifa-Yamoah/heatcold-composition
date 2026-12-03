@@ -1,4 +1,4 @@
-# From cold to heat: the changing composition of temperature-attributable mortality in 204 countries and territories, 1990 to 2023
+# Code: The Changing Composition of Temperature-Attributable Mortality in 204 Countries and Territories, 1990 to 2023
 
 Secondary analysis of Global Burden of Disease Study 2023 (GBD 2023) estimates of deaths attributable
 to high and low temperature. Author: Eben Afrifa-Yamoah (Edith Cowan University).
