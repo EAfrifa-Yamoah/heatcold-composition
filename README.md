@@ -49,6 +49,28 @@ Rscript R/04_tables.R
 * The GBD temperature covariate is carried forward unchanged after 2020; analyses that use it stop
   in 2020.
 
+## How to cite
+
+Eben Afrifa-Yamoah. (2026). Code: The Changing Composition of Temperature-Attributable Mortality in
+204 Countries and Territories, 1990 to 2023 (Version v.1.0.1) [Computer software]. Zenodo.
+https://doi.org/10.5281/zenodo.24769082
+
+```bibtex
+@software{afrifayamoah2026code,
+  author    = {Afrifa-Yamoah, Eben},
+  title     = {Code: The Changing Composition of Temperature-Attributable Mortality in 204 Countries
+               and Territories, 1990 to 2023},
+  year      = {2026},
+  version   = {v.1.0.1},
+  publisher = {Zenodo},
+  doi       = {10.5281/zenodo.24769082},
+  url       = {https://doi.org/10.5281/zenodo.24769082}
+}
+```
+
+The same metadata are in `CITATION.cff`. Estimates from GBD 2023 should be cited separately to the
+Institute for Health Metrics and Evaluation.
+
 ## Use of generative AI
 
 Claude (Anthropic) was used to retrieve the estimates through the GBD 2023 connector, to write and
