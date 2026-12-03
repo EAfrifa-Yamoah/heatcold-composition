@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+type: software
+title: "Code: The Changing Composition of Temperature-Attributable Mortality in 204 Countries and Territories, 1990 to 2023"
+version: v.1.0.1
+doi: 10.5281/zenodo.24769082
+authors:
+  - family-names: Afrifa-Yamoah
+    given-names: Eben
+    affiliation: Edith Cowan University
+repository-code: "https://github.com/EAfrifa-Yamoah/heatcold-composition"
+license: MIT
+preferred-citation:
+  type: software
+  title: "Code: The Changing Composition of Temperature-Attributable Mortality in 204 Countries and Territories, 1990 to 2023"
+  version: v.1.0.1
+  year: 2026
+  doi: 10.5281/zenodo.24769082
+  url: "https://doi.org/10.5281/zenodo.24769082"
+  publisher:
+    name: Zenodo
+  authors:
+    - family-names: Afrifa-Yamoah
+      given-names: Eben
+      affiliation: Edith Cowan University
