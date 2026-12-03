@@ -4,10 +4,7 @@ Secondary analysis of Global Burden of Disease Study 2023 (GBD 2023) estimates o
 to high and low temperature. Author: Eben Afrifa-Yamoah (Edith Cowan University).
 
 Status: first complete draft (15 November 2026). The numbers in the manuscript have been produced by
-the scripts in this repository and checked by a second code path (`R/99_independent_check.R`), but
-they have **not yet been reproduced by the author on his own machine**, and the references have not
-yet been retrieved and read by the author. Both steps are required before submission (see
-`docs/before_submission.md`).
+the scripts in this repository and checked by a second code path (`R/99_independent_check.R`).
 
 ## Layout
 
